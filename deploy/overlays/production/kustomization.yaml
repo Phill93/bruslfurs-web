@@ -9,7 +9,7 @@ labels:
 images:
 - name: buslfurs-web
   newName: ghcr.io/phill93/bruslfurs-web
-  newTag: 7785c7cfbd56-138
+  newTag: 0e3f761205a9-139
 patches:
 - patch: |-
     - op: replace
